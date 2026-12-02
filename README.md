@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/26StringReverseOrder` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStringReverseOrder`](https://github.com/YuZhangWang/CppStringReverseOrder) |
-| 配套博客 | [String Reverse Order](https://yuzhang.wang/project-cpp-string-reverse-order/) |
+| 配套博客 | [String Reverse Order](https://yuzhang.wang/243-cpp-string-reverse-order/) |
 
 ## 目录结构
 
@@ -117,7 +117,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[String Reverse Order](https://yuzhang.wang/project-cpp-string-reverse-order/)
+- 博客文章：[String Reverse Order](https://yuzhang.wang/243-cpp-string-reverse-order/)
 - GitHub 仓库：[CppStringReverseOrder](https://github.com/YuZhangWang/CppStringReverseOrder)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
